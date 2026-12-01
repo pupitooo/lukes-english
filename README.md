@@ -58,7 +58,7 @@ The checks run every quiz with mobile touch interaction in Chromium and WebKit. 
 
 ## Current lessons
 
-Seven lessons are available, dated November 2 through December 1, 2026. Lesson 6 includes class notes, a listening recording and an interactive exercise with 35 graded questions plus a personal story task. Lesson 7 currently contains class notes only; its homework has not been supplied yet.
+Seven lessons are available, dated November 2 through December 1, 2026. Lesson 6 includes class notes, a listening recording and an interactive exercise with 35 graded questions plus a personal story task. Lesson 7 includes class notes, a listening recording and an interactive exercise with 35 graded questions plus a status update task.
 
 ## Initial content
 

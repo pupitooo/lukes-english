@@ -1,17 +1,26 @@
 {
   "title": "The Test, then What They Said",
-  "description": "A review of the first lessons, followed by reported speech and a client call. Class notes are available; homework has not been supplied yet.",
+  "description": "Review reported speech, reporting verbs, and past tenses with a database incident listening, interactive exercises, and a status update of your own.",
   "date": "2026-12-01",
   "number": 7,
   "tags": [
     "Review",
     "Reported speech",
-    "Client calls"
+    "Client calls",
+    "Listening"
   ],
   "files": {
     "Class - Handout.html": {
       "title": "Class notes",
       "description": "Twenty review prompts, reporting verbs, reported questions, and the client call word for word."
+    },
+    "Homework - 1 Listening.mp3": {
+      "title": "Lesson listening",
+      "description": "The database that disappeared."
+    },
+    "Homework - 3 Exercise.html": {
+      "title": "The database that disappeared",
+      "description": "Reported speech, Czech-to-English translation, listening questions, and a status update task."
     }
   }
 }
